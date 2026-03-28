@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PatchCity — Report Issue</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="page-wrap">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="nav-back">
+        <a href="index.html" style="display:flex;align-items:center;gap:6px;text-decoration:none;color:#1a1a2e;">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#6b6b80" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          Report Issue
+        </a>
+      </div>
+      <span class="nav-pts">+150 pts</span>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="page-content">
+      <div class="report-body">
+        <div class="report-heading">Report an Issue</div>
+        <div class="report-sub">Help improve your city. Every report earns you points!</div>
+
+        <!-- PHOTO UPLOAD -->
+        <input type="file" id="photo-input" accept="image/*" style="display:none;" capture="environment"/>
+        <div class="upload-zone">
+          <div class="upload-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#c45510" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          </div>
+          <div class="upload-text">Tap to take photo or upload from gallery</div>
+          <button class="upload-btn">Upload Photo</button>
+        </div>
+
+        <!-- CATEGORY -->
+        <label class="form-label">Select Category</label>
+        <div class="cat-grid">
+          <div class="cat-item active">
+            <div class="cat-icon" style="background:#fff4ee;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#c45510" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/></svg>
+            </div>
+            <div class="cat-label">Pothole</div>
+          </div>
+          <div class="cat-item">
+            <div class="cat-icon" style="background:#EAF3DE;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#3B6D11" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83"/></svg>
+            </div>
+            <div class="cat-label">Streetlight</div>
+          </div>
+          <div class="cat-item">
+            <div class="cat-icon" style="background:#EEEDFE;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#534AB7" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/></svg>
+            </div>
+            <div class="cat-label">Garbage</div>
+          </div>
+          <div class="cat-item">
+            <div class="cat-icon" style="background:#E6F1FB;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#185FA5" stroke-width="2"><path d="M12 2a10 10 0 0 1 0 20 10 10 0 0 1 0-20"/><path d="M2 12h4M18 12h4"/></svg>
+            </div>
+            <div class="cat-label">Water Leak</div>
+          </div>
+          <div class="cat-item">
+            <div class="cat-icon" style="background:#FAECE7;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#993C1D" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+            </div>
+            <div class="cat-label">Road Damage</div>
+          </div>
+          <div class="cat-item">
+            <div class="cat-icon" style="background:#F1EFE8;">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#5F5E5A" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/></svg>
+            </div>
+            <div class="cat-label">Other</div>
+          </div>
+        </div>
+
+        <!-- DESCRIPTION -->
+        <label class="form-label">Description</label>
+        <textarea class="finput" rows="3" placeholder="Describe the issue briefly..."></textarea>
+
+        <!-- LOCATION -->
+        <label class="form-label">Location</label>
+        <div class="loc-row">
+          <button class="loc-btn">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#c45510" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Use my location
+          </button>
+          <input class="finput" placeholder="Or enter ward name" style="margin:0;"/>
+        </div>
+
+        <button class="submit-btn">Submit Report</button>
+      </div>
+    </div>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="bni" id="nav-home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="report.html" class="bni active" id="nav-report">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ea6c1e" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span style="color:#ea6c1e;">Report</span>
+      </a>
+      <a href="my-reports.html" class="bni" id="nav-myreports">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+        <span>My Reports</span>
+      </a>
+      <a href="leaderboard.html" class="bni" id="nav-leaderboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></svg>
+        <span>Leaderboard</span>
+      </a>
+    </nav>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

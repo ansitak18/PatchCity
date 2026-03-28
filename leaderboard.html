@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PatchCity — Leaderboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="page-wrap">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <span class="nav-title">Leaderboard</span>
+      <span class="nav-badge">This Week</span>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="page-content">
+      <div class="lb-body">
+
+        <!-- TABS -->
+        <div class="lb-tabs">
+          <button class="seg active">Citizens</button>
+          <button class="seg">Wards</button>
+        </div>
+
+        <!-- CITIZENS LIST -->
+        <div id="citizens-section">
+          <div class="lb-item">
+            <span class="lb-rank r1">1</span>
+            <div class="lb-av" style="background:#FAEEDA;color:#633806;">RK</div>
+            <div class="lb-info">
+              <div class="lb-name">Rahul Kumar</div>
+              <div class="lb-ward">Harmu Ward</div>
+            </div>
+            <span class="lb-pts">2,840 pts</span>
+          </div>
+
+          <div class="lb-item">
+            <span class="lb-rank r2">2</span>
+            <div class="lb-av" style="background:#F1EFE8;color:#444441;">PS</div>
+            <div class="lb-info">
+              <div class="lb-name">Priya Singh</div>
+              <div class="lb-ward">Lalpur Ward</div>
+            </div>
+            <span class="lb-pts">2,310 pts</span>
+          </div>
+
+          <div class="lb-item">
+            <span class="lb-rank r3">3</span>
+            <div class="lb-av" style="background:#FAECE7;color:#712B13;">AM</div>
+            <div class="lb-info">
+              <div class="lb-name">Amit Mahto</div>
+              <div class="lb-ward">Doranda Ward</div>
+            </div>
+            <span class="lb-pts">1,990 pts</span>
+          </div>
+
+          <div class="lb-item">
+            <span class="lb-rank r4">4</span>
+            <div class="lb-av" style="background:#EEEDFE;color:#3C3489;">JY</div>
+            <div class="lb-info">
+              <div class="lb-name">Joy Yadav</div>
+              <div class="lb-ward">Harmu Ward</div>
+            </div>
+            <span class="lb-pts">840 pts</span>
+          </div>
+
+          <div class="lb-item">
+            <span class="lb-rank r4">5</span>
+            <div class="lb-av" style="background:#E1F5EE;color:#085041;">SK</div>
+            <div class="lb-info">
+              <div class="lb-name">Sunita Kumari</div>
+              <div class="lb-ward">Lalpur Ward</div>
+            </div>
+            <span class="lb-pts">720 pts</span>
+          </div>
+        </div>
+
+        <!-- WARDS LIST (hidden by default) -->
+        <div id="wards-section" style="display:none;">
+          <div class="ward-section">
+            <div class="ward-section-title">Ward Rankings</div>
+            <div class="ward-item">
+              <div class="ward-top">
+                <span class="ward-n">🥇 Harmu Ward</span>
+                <span class="ward-s">94 pts</span>
+              </div>
+              <div class="prog"><div class="prog-f" style="width:94%"></div></div>
+            </div>
+            <div class="ward-item">
+              <div class="ward-top">
+                <span class="ward-n">🥈 Lalpur Ward</span>
+                <span class="ward-s">81 pts</span>
+              </div>
+              <div class="prog"><div class="prog-f" style="width:81%"></div></div>
+            </div>
+            <div class="ward-item">
+              <div class="ward-top">
+                <span class="ward-n">🥉 Doranda Ward</span>
+                <span class="ward-s">76 pts</span>
+              </div>
+              <div class="prog"><div class="prog-f" style="width:76%"></div></div>
+            </div>
+            <div class="ward-item">
+              <div class="ward-top">
+                <span class="ward-n">Kanke Ward</span>
+                <span class="ward-s">61 pts</span>
+              </div>
+              <div class="prog"><div class="prog-f" style="width:61%"></div></div>
+            </div>
+            <div class="ward-item">
+              <div class="ward-top">
+                <span class="ward-n">Argora Ward</span>
+                <span class="ward-s">48 pts</span>
+              </div>
+              <div class="prog"><div class="prog-f" style="width:48%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="bni" id="nav-home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="report.html" class="bni" id="nav-report">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>Report</span>
+      </a>
+      <a href="my-reports.html" class="bni" id="nav-myreports">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+        <span>My Reports</span>
+      </a>
+      <a href="leaderboard.html" class="bni active" id="nav-leaderboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ea6c1e" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></svg>
+        <span style="color:#ea6c1e;">Leaderboard</span>
+      </a>
+    </nav>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

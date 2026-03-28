@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PatchCity — My Reports</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="page-wrap">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <span class="nav-title">My Reports</span>
+      <span style="font-size:13px;color:#ea6c1e;font-weight:600;">Total: 840 pts</span>
+    </nav>
+
+    <!-- CONTENT -->
+    <div class="page-content">
+      <div class="reports-body">
+
+        <!-- TOTAL PTS BAR -->
+        <div class="total-pts-bar">
+          <div>
+            <div class="tpb-label">Your Points</div>
+            <div class="tpb-pts">840 pts</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:11px;color:#9b99aa;">Rank</div>
+            <div style="font-size:20px;font-weight:800;color:#1a1a2e;">#4</div>
+          </div>
+        </div>
+
+        <!-- TABS -->
+        <div class="tab-row">
+          <button class="tab active">All</button>
+          <button class="tab">Pending</button>
+          <button class="tab">Verified</button>
+          <button class="tab">Resolved</button>
+        </div>
+
+        <!-- REPORT ITEMS -->
+        <div class="report-item">
+          <div class="ri-img" style="background:#fff4ee;">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#c45510" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/></svg>
+          </div>
+          <div class="ri-info">
+            <div class="ri-title">Pothole near Harmu Chowk</div>
+            <div class="ri-meta">Harmu Ward • 2 hours ago</div>
+            <div class="pts-tag">+100 pts earned</div>
+          </div>
+          <span class="status-badge s-verified">Verified</span>
+        </div>
+
+        <div class="report-item">
+          <div class="ri-img" style="background:#EAF3DE;">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3B6D11" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83"/></svg>
+          </div>
+          <div class="ri-info">
+            <div class="ri-title">Broken streetlight, Main Rd</div>
+            <div class="ri-meta">Harmu Ward • Yesterday</div>
+            <div class="pts-tag">+80 pts earned</div>
+          </div>
+          <span class="status-badge s-resolved">Resolved</span>
+        </div>
+
+        <div class="report-item">
+          <div class="ri-img" style="background:#EEEDFE;">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#534AB7" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/></svg>
+          </div>
+          <div class="ri-info">
+            <div class="ri-title">Illegal garbage dump</div>
+            <div class="ri-meta">Harmu Ward • 2 days ago</div>
+            <div class="pts-tag">Awaiting review</div>
+          </div>
+          <span class="status-badge s-pending">Pending</span>
+        </div>
+
+        <div class="report-item">
+          <div class="ri-img" style="background:#E6F1FB;">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#185FA5" stroke-width="2"><path d="M12 2a10 10 0 0 1 0 20"/></svg>
+          </div>
+          <div class="ri-info">
+            <div class="ri-title">Water pipe leaking</div>
+            <div class="ri-meta">Harmu Ward • 3 days ago</div>
+            <div class="pts-tag">+90 pts earned</div>
+          </div>
+          <span class="status-badge s-resolved">Resolved</span>
+        </div>
+
+        <div class="report-item">
+          <div class="ri-img" style="background:#FAECE7;">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#993C1D" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          </div>
+          <div class="ri-info">
+            <div class="ri-title">Road damage, Sector 4</div>
+            <div class="ri-meta">Harmu Ward • 4 days ago</div>
+            <div class="pts-tag">+150 pts earned</div>
+          </div>
+          <span class="status-badge s-verified">Verified</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="bni" id="nav-home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="report.html" class="bni" id="nav-report">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <span>Report</span>
+      </a>
+      <a href="my-reports.html" class="bni active" id="nav-myreports">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#ea6c1e" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+        <span style="color:#ea6c1e;">My Reports</span>
+      </a>
+      <a href="leaderboard.html" class="bni" id="nav-leaderboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#9b99aa" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></svg>
+        <span>Leaderboard</span>
+      </a>
+    </nav>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
